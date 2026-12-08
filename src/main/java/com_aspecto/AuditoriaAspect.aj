@@ -18,4 +18,8 @@ public aspect AuditoriaAspect {
             + thisJoinPoint.getSignature().toShortString()
             + " | Motivo: " + e.getMessage());
     }
+
+    // Regra arquitetural em tempo de compilacao (restrita ao dominio Conta)
+    declare warning: call(* java.io.PrintStream.print*(..)) && within(com_aspecto.Conta):
+        "Regra arquitetural: classes de dominio nao devem escrever direto no console.";
 }
