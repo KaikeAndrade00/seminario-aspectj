@@ -49,6 +49,10 @@ No Linux / macOS:
 ```bash
 ./mvnw clean compile exec:java
 ```
+ou
+```bash
+./mvnw exec:java -q -o
+```
 
 Se preferir rodar apenas a compilação para inspecionar a tecelagem (*weaving*) exibida por `<showWeaveInfo>true</showWeaveInfo>`:
 
