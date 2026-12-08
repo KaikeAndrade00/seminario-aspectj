@@ -1,7 +1,15 @@
 package com_aspecto;
 
+import sem_aspecto.ContaOO;
+
 public class Main {
     public static void main(String[] args) {
+        System.out.println("=== VERSAO OO PURA (Sem Aspectos) ===");
+        ContaOO aliceOO = new ContaOO("Alice", 2000.0);
+        ContaOO bobOO = new ContaOO("Bob", 500.0);
+        aliceOO.transferir(bobOO, 300.0);
+        System.out.println();
+
         Conta alice = new Conta("Alice", 2000.0);
         Conta bob = new Conta("Bob", 500.0);
 
